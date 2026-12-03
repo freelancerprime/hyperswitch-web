@@ -17,6 +17,9 @@ let paymentListLookupNew = (~paymentMethodListValue: paymentMethodsManagement) =
     "momo",
     "touch_n_go",
     "mifinity",
+    "kuraimi",
+    "floosak",
+    "jawali",
   ]
   let otherPaymentList = []
   paymentMethodListValue.paymentMethodsEnabled->Array.forEach(item => {

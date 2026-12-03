@@ -1046,6 +1046,10 @@ let appendRedirectPaymentMethods = [
   "breadpay",
   "flexiti",
   "bluecode",
+  // QPay Yemeni wallets → {"wallet": {"<type>_redirect": {}}}
+  "kuraimi",
+  "floosak",
+  "jawali",
 ]
 
 let appendBankeDebitMethods = ["sepa"]

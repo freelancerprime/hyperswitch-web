@@ -2160,6 +2160,21 @@ License)
     />
   </symbol>
 
+  <!-- QPay placeholder mark for Kuraimi; replace with the provider's official logo. -->
+  <symbol id="kuraimi" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="240" height="240" rx="48" fill="#0B6E4F" />
+    <text x="120" y="150" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="96" font-weight="bold" fill="#FFFFFF">ك</text>
+  </symbol>
+  <!-- QPay placeholder mark for Floosak; replace with the provider's official logo. -->
+  <symbol id="floosak" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="240" height="240" rx="48" fill="#5B2C83" />
+    <text x="120" y="150" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="96" font-weight="bold" fill="#FFFFFF">ف</text>
+  </symbol>
+  <!-- QPay placeholder mark for Jawali; replace with the provider's official logo. -->
+  <symbol id="jawali" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="240" height="240" rx="48" fill="#C8102E" />
+    <text x="120" y="150" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="96" font-weight="bold" fill="#FFFFFF">ج</text>
+  </symbol>
   <symbol id="skrill" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
     <rect width="240" height="240" fill="#980A94" />
     <path d="M90 80L45 125L90 170L135 125L90 80Z" fill="#F5F3EE" />

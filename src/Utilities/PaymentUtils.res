@@ -37,6 +37,9 @@ let paymentListLookupNew = (
     "bluecode",
     "revolut_pay",
     "skrill",
+    "kuraimi",
+    "floosak",
+    "jawali",
   ]
   let otherPaymentList = []
 

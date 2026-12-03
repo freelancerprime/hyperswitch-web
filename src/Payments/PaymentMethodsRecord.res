@@ -660,6 +660,29 @@ let getPaymentMethodsFields = (~localeString: LocaleStringTypes.localeStrings) =
     displayName: "Skrill",
     miniIcon: None,
   },
+  // QPay: Yemeni wallets. No fields: the customer types the PIN / SMS code / voucher on
+  // the QPay-hosted page the payment redirects to.
+  {
+    paymentMethodName: "kuraimi",
+    fields: [InfoElement],
+    icon: Some(icon("kuraimi", ~size=19)),
+    displayName: localeString.payment_methods_kuraimi,
+    miniIcon: None,
+  },
+  {
+    paymentMethodName: "floosak",
+    fields: [InfoElement],
+    icon: Some(icon("floosak", ~size=19)),
+    displayName: localeString.payment_methods_floosak,
+    miniIcon: None,
+  },
+  {
+    paymentMethodName: "jawali",
+    fields: [InfoElement],
+    icon: Some(icon("jawali", ~size=19)),
+    displayName: localeString.payment_methods_jawali,
+    miniIcon: None,
+  },
   {
     paymentMethodName: "bluecode",
     fields: [InfoElement],
